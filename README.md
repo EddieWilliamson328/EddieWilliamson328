@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi all, I'm EddieWilliamson328 🚀
 
-<!--
-**EddieWilliamson328/EddieWilliamson328** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · Working on open source
 
-Here are some ideas to get you started:
+**Toolbox:** Java & Kotlin, Python & pandas, Swift & iOS, Java, Go & PostgreSQL, Python & FastAPI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Big on martial arts
+- Trying to keep the plants alive
+
+### Quick intro
+
+- 💬 Ask me about web performance
+- 🎯 Interested in CLI design and web performance
+- 📍 Based in Heidelberg, Germany
+
+_That's all for now — have a great day._
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
